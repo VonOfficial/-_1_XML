@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<notebook xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:noNamespaceSchemaLocation="notebook.xsd">
+    
+    <!-- Список офисов -->
+    <offices>
+        <office code="OFF001">Главный офис</office>
+        <office code="OFF002">Филиал на Невском</office>
+        <office code="OFF003">Технический отдел</office>
+    </offices>
+    
+    <!-- Сотрудник 1 -->
+    <person id="P001" office="OFF001">
+        <name>
+            <first>Иван</first>
+            <surname>Петров</surname>
+        </name>
+        <address>
+            <city>Москва</city>
+            <street>Тверская, 12</street>
+            <index>123456</index>
+        </address>
+        <phones>
+            <phone type="work">495-12-34</phone>
+            <phone type="home">495-56-78</phone>
+        </phones>
+    </person>
+    
+    <!-- Сотрудник 2 -->
+    <person id="P002" office="OFF002">
+        <name>
+            <first>Анна</first>
+            <surname>Иванова</surname>
+        </name>
+        <address>
+            <city>Санкт-Петербург</city>
+            <street>Невский, 45</street>
+            <index>654321</index>
+        </address>
+        <phones>
+            <phone type="work">812-33-44</phone>
+        </phones>
+    </person>
+    
+    <!-- Сотрудник 3 -->
+    <person id="P003" office="OFF001">
+        <name>
+            <first>Сергей</first>
+            <surname>Смирнов</surname>
+        </name>
+        <address>
+            <street>Ленина, 7</street>
+            <city>Казань</city>
+            <index>420111</index>
+        </address>
+        <phones>
+            <phone type="work">843-55-66</phone>
+            <phone type="home">843-77-88</phone>
+            <phone>927-99-00</phone> <!-- Без атрибута type -->
+        </phones>
+    </person>
+    
+    <!-- Сотрудник 4 (минимально допустимый набор: один person) -->
+    <person id="P004" office="OFF003">
+        <name>
+            <first>Мария</first>
+            <surname>Козлова</surname>
+        </name>
+        <address>
+            <index>678900</index>
+            <city>Екатеринбург</city>
+            <street>Малышева, 50</street>
+        </address>
+        <phones>
+            <!-- Можно вообще не указывать телефоны -->
+        </phones>
+    </person>
+    
+</notebook>
